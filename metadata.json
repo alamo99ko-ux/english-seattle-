@@ -1,0 +1,6 @@
+{
+  "name": "OHC × 채널앤글로벌 | 시애틀 영어 동기부여 글로벌 캠프",
+  "description": "시애틀 4주 영어 집중 교육 및 마이크로소프트·보잉·스타벅스·코스트코·아마존 글로벌 기업 벤치마킹 캠프",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
